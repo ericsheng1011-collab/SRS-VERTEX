@@ -45,12 +45,12 @@ body{font-family:Inter,Arial,sans-serif;font-weight:400} h1,h2,h3,h4,h5,h6,.logo
 /* V12: illustrative editorial photos for each partnership audience. */
 .home-partnerships .partner-types article{display:flex;flex-direction:column;min-width:0}
 .home-partnerships .partner-types h3{min-height:2.2em}
-.partner-photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;margin:0 0 14px}
+.partner-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center;margin:0 0 14px}
 @media(max-width:800px){.home-partnerships .partner-types h3{min-height:2.2em}}
-@media(max-width:480px){.home-partnerships .partner-types h3{min-height:0}.partner-photo{aspect-ratio:16/10;max-height:250px}}
+@media(max-width:480px){.home-partnerships .partner-types h3{min-height:0}.partner-photo{height:auto;aspect-ratio:16/10;max-height:250px}}
 
 /* Keep the full department-store facade visible at every viewport. */
-.partner-photo.department-exterior{object-fit:contain;aspect-ratio:4/3;max-height:none}
+.partner-photo.department-exterior{height:auto;object-fit:contain;aspect-ratio:4/3;max-height:none}
 
 /* About Us mission and vision editorial image. */
 .about-mission figure{height:auto;aspect-ratio:3/2;background:transparent;display:block}.about-mission figure img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
